@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #181818;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+}
+
+/* Barre supérieure */
+
+header {
+    height: 65px;
+    background-color: #252525;
+    border-bottom: 1px solid #404040;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Organisation de l'application */
+
+.application {
+    display: flex;
+    height: calc(100vh - 65px);
+}
+
+/* Panneau gauche */
+
+.bibliotheque {
+    width: 230px;
+    background-color: #222222;
+    border-right: 1px solid #404040;
+    padding: 15px;
+}
+
+/* Espace de travail */
+
+.workspace {
+    flex: 1;
+    padding: 20px;
+    background-color: #181818;
+    background-image: radial-gradient(
+        #414141 1px,
+        transparent 1px
+    );
+    background-size: 20px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Panneau droit */
+
+.proprietes {
+    width: 250px;
+    background-color: #222222;
+    border-left: 1px solid #404040;
+    padding: 15px;
+}
+
+.proprietes p {
+    color: #888888;
+    font-size: 13px;
+}
+
+/* Boutons */
+
+button {
+    background-color: #333333;
+    color: #eeeeee;
+    border: 1px solid #484848;
+    border-radius: 4px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+button:hover {
+    background-color: #484848;
+}
+
+.bibliotheque button {
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+    text-align: left;
+}
